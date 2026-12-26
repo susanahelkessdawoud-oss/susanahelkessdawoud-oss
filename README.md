@@ -20,6 +20,7 @@ Python · C · C++ · Java · JavaScript · SQL · Dart/Flutter · Linux · Post
 | Project | What it is | My part |
 |---|---|---|
 | [FlowPilot](https://github.com/susanahelkessdawoud-oss/FlowPilot-) | Linux workflow manager in C (team of 5) | IPC and protocol layer |
+| [Aysh Care](https://github.com/judymeloukk/aysh-care2) | Online pharmacy: Next.js, Express, PostgreSQL (team repository) | Database, automated and manual testing (team of 5) |
 | [CTRL+SPACE](https://github.com/susanahelkessdawoud-oss/CTRL-SPACE) | NASA Space Apps 2026: microgravity fire research explorer | Team Leader (team of 3) |
 | [FraudLens AI](https://github.com/susanahelkessdawoud-oss/FraudLens-AI) | Explainable fraud investigation assistant | Team of 3 |
 | [CVora](https://github.com/susanahelkessdawoud-oss/CVora-AI-Powered-Resume-Builder-Career-Intelligence-Platform) | AI CV builder in Flutter | Mobile app developer |
